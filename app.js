@@ -73,7 +73,7 @@ main()
   .catch((err) => console.log(err));
 
 async function main() {
-  await mongoose.connect("mongodb://127.0.0.1:27017/Post");
+  await mongoose.connect("mongodb+srv://aaryan:posting243@cluster0.zmd7x9v.mongodb.net/");
 }
 
 //Start the server
