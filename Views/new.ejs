@@ -1,0 +1,82 @@
+<% layout("Layouts/boilerplate") %>
+
+<body>
+  <div class="row">
+    <div class="col-6 offset-2">
+      <br /><br />
+      <h4>Create New Account</h4>
+      <form
+        method="post"
+        action="/postings"
+        novalidate
+        class="needs-validation"
+        enctype="multipart/form-data"
+      >
+        <div class="mb-3">
+          <label for="username" class="form-label">Username</label>
+          <input
+            type="text"
+            name="posting[username]"
+            placeholder="enter your username"
+            class="form-control"
+            required
+          />
+        </div>
+        <div class="row">
+          <div class="mb-3 col-md-5">
+            <label for="followers" class="form-label">Followers</label>
+            <input
+              type="number"
+              name="posting[followers]"
+              placeholder="enter your followers count"
+              class="form-control"
+              required
+            />
+          </div>
+          <div class="mb-3 col-md-6">
+            <label for="following" class="form-label"> following</label>
+            <input
+              type="number"
+              name="posting[following]"
+              placeholder="enter your following count"
+              class="form-control"
+              required
+            />
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="file" class="form-label">Upload Your File</label>
+          <input
+            type="file"
+            name="posting[image]"
+            placeholder="enter file URL/Link"
+            class="form-control"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="location" class="form-label">Location</label>
+          <input
+            type="text"
+            name="posting[location]"
+            placeholder="enter your location"
+            class="form-control"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="country" class="form-label"> Country</label>
+          <input
+            type="text"
+            name="posting[country]"
+            placeholder="enter your country name"
+            class="form-control"
+            required
+          />
+        </div>
+        <br />
+        <button class="btn btn-success add-btn">Create</button>
+      </form>
+    </div>
+  </div>
+</body>

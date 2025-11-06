@@ -1,0 +1,40 @@
+<% layout("/Layouts/boilerplate") %>
+<body>
+    <div class="row mt-3">
+        <div class="col-8 offset-2">
+    <h4> Create New Account </h4>
+    <form method="post" action="/postings/<%= posting._id %>?_method=PUT" class="needs-validation" enctype="multipart/form-data">
+        <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+    <input type="text" name="posting[username]"  value="<%= posting.username %>" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="followers" class="form-label"> Followers</label>
+    <input type="number" name="posting[followers]" value="<%= posting.followers %>" class="form-control" required/>
+    </div>
+    <div class="mb-3">
+        <label for="following" class="form-label"> Following</label>
+    <input type="number" name="posting[following]" value="<%= posting.following %>" class="form-control" required/>
+    </div>
+    <div class="mb-3">
+       <img src="<%= originalImageUrl %>" />
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Upload Image </label>
+        <input type="file" name="posting[image]" class="form-control" />
+    </div>
+    <div class="mb-3">
+       <label for="location" class="form-label">Location</label>
+    <input type="text" name="posting[location]" value="<%= posting.location %>" class="form-control" required/>
+    </div>
+    <div class="mb-3">
+        <label for="country" class="form-label">Country</label>
+    <input type="text" name="posting[country]" value="<%= posting.country  %>"class="form-control" required />
+    </div>
+    <button class="btn btn-success mt-3" >Edit</button>
+    </form>
+    </div>
+    </div>
+</body>
+
+</html>                                                                                                                                                                         

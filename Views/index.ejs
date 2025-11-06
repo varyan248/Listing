@@ -1,0 +1,29 @@
+<% layout("/Layouts/boilerplate") %>
+<h3>POSTS :-</h3>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+  <% for (let posting of allPostings) { %>
+  <div class="col">
+    <div class="card col posting-card">
+      <img
+        src="<%= posting.image.url %>"
+        class="card-img-top"
+        alt="listing_image"
+        style="height: 20rem; object-fit: cover"
+      />
+      <div class="card-body">
+        <p class="card-text">
+          <b
+            ><a
+              href="/postings/<%= posting._id %>"
+              class="posting-link text-decoration-none text-dark"
+            >
+              <%= posting.username %><br />
+              Followers : <%= posting.followers %>
+            </a></b
+          >
+        </p>
+      </div>
+    </div>
+  </div>
+  <% } %>
+</div>

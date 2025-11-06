@@ -1,0 +1,151 @@
+/* ===== Global Reset ===== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  height: 5rem;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.fa-compass {
+  color: #dc3545; /* Bootstrap red shade */
+  font-size: 2rem;
+  margin-right: 0.5rem;
+}
+
+.nav-link {
+  color: #222 !important;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #dc3545 !important; /* red on hover */
+}
+
+/* ===== Footer ===== */
+.f-info {
+  height: auto;
+  padding: 2rem 1rem;
+  background-color: #f7f7f7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  border-top: 1px solid #ddd;
+}
+
+.f-info-links,
+.f-info-brand,
+.f-info-socials {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+/* Links */
+.f-info-links a {
+  text-decoration: none;
+  color: #222;
+  margin: 0 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+  color: #dc3545;
+}
+
+/* Brand */
+.f-info-brand {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Social Icons */
+.f-info-socials a {
+  font-size: 1.3rem;
+  margin: 0 0.5rem;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.f-info-socials a:hover {
+  color: #dc3545;
+}
+
+/* ===== Responsive ===== */
+@media (min-width: 768px) {
+  .f-info {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+    text-align: left;
+  }
+
+  .f-info-links,
+  .f-info-brand,
+  .f-info-socials {
+    width: auto;
+  }
+}
+
+/* Card */
+.posting-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+.card-img-top {
+  border-radius: 1rem;
+  width: 100% !important;
+  object-fit: cover;
+}
+.card-text {
+  font-size: 1.3rem;
+}
+.card-body {
+  padding: 0 !important ;
+  margin: 0 !important;
+}
+.posting-link {
+  text-decoration: none;
+}
+
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important ;
+}
+
+/* show  */
+
+.show-img {
+  height: 30vh;
+}
+
+/* btn */
+.btns {
+  display: flex !important;
+}
+
+/* map */
+
+#map {
+  height: 400px;
+  width: 80vh;
+}
